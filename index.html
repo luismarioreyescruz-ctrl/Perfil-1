@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Profesional - Luis Mario</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* CSS INTEGRADO */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            background: linear-gradient(#0a1f44, #0d2c6b);
+            color: white;
+            width: 30%;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .foto {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 15px auto;
+            border: 4px solid white;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .sidebar h1, .sidebar h2, .sidebar p {
+            text-align: center;
+        }
+
+        .sidebar h2 {
+            margin: 0;
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        .section {
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .social-icons2 a {
+            color: white;
+            margin: 0 10px;
+            font-size: 20px;
+            text-decoration: none;
+        }
+
+        /* HABILIDADES */
+        .skill {
+            background: #1e3c72;
+            padding: 8px;
+            margin: 5px 0;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        .content {
+            width: 70%;
+            padding: 30px;
+            background: white;
+        }
+
+        h2 {
+            color: #0a1f44;
+        }
+
+        /* BOTÓN Y CONTENEDOR EXTRA */
+        #masExperiencia {
+            display: none; /* Oculto por defecto */
+            margin-top: 15px;
+            padding: 10px;
+            border-left: 3px solid #0a1f44;
+            background: #f9f9f9;
+        }
+
+        button {
+            padding: 10px 15px;
+            background: #0a1f44;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #1e3c72;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .container { flex-direction: column; }
+            .sidebar, .content { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+        <img src="Mario.jpg" class="foto" alt="Luis Mario">
+
+        <h1>Luis Mario</h1>
+        <h2>Reyes Cruz</h2>
+        <p>Desarrollador Web</p>
+
+        <div class="section">
+            <h3>Contacto</h3>
+            <p><i class="fas fa-envelope"></i> luismarioreyescruz@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +52 123 456 7890</p>
+ <div class="social-icons2">
+                <a href="https://wa.me/524891302632" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.facebook.com/MarioReyes" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/marioreyes_cruz" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>Habilidades</h3>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+        </div>
+    </div>
+
+    <div class="content">
+        <section>
+            <h2>Sobre mí</h2>
+            <p>Desarrollador web apasionado por crear interfaces modernas y funcionales.</p>
+        </section>
+
+        <section>
+            <h2>Experiencia</h2>
+            <div class="job">
+                <h4>Desarrollador Web</h4>
+                <span>2022 - Presente</span>
+                <p>Creación de sitios responsivos.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Proyectos</h2>
+            <div id="masExperiencia">
+                <p><strong>Proyecto Personal:</strong> Portafolio interactivo para mostrarle mi servicios requeridos.</p>
+                <p><strong>Actividadesen navegación:</strong> Sistema de navegación pra visualizarlo también soy diseñador gráfico.</p>
+                <p><strong>Proveniente:</strong>Soy de San Luis Potosí México.</p>
+            </div>
+            <button id="btnVerMas" onclick="mostrarMas()">Ver más</button>
+        </section>
+    </div>
+</div>
+
+<script>
+    // Lógica para que el botón funcione correctamente
+    function mostrarMas() {
+        let extra = document.getElementById("masExperiencia");
+        let boton = document.getElementById("btnVerMas");
+
+        if (extra.style.display === "block") {
+            extra.style.display = "none";
+            boton.innerText = "Ver más";
+        } else {
+            extra.style.display = "block";
+            boton.innerText = "Ver menos";
+        }
+    }
+</script>
+
+</body>
+  </html>
+  
